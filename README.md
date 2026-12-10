@@ -1,5 +1,7 @@
 # HZ-Pain Navigator
 
+[Open the live Streamlit app](https://hz-pain-navigator.streamlit.app/)
+
 A bilingual Streamlit dashboard for 48-hour herpes zoster pain trajectories and repeated rescue opioid risk. It includes a risk calculator, a pain trajectory editor, and temporal-validation charts.
 
 ## Run locally
